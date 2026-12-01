@@ -12,7 +12,7 @@ I'm an Artificial Intelligence Engineering student at **Bahçeşehir University*
 
 | Lab | Topic | What I built | Code |
 |:---:|---|---|:---:|
-| 1 | Git Introduction | I practiced the Git workflow by committing my C++ review exercises and pushing them to GitHub. | [View](https://github.com/Leyaneida/Leyaneida.github.io/tree/main/labs/lab01-git-introduction) |
+| 2 | Functions & Arrays | I wrote and tested C++ functions that work with arrays. | [View](https://github.com/Leyaneida/Leyaneida.github.io/tree/main/labs/lab01-git-introduction) |
 | 3 | Complexity Analysis | I compared how the running time changed as I increased the input size and connected the results to Big-O. | [View](https://github.com/Leyaneida/Leyaneida.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | I worked on inserting, removing, and finding values in an array list. Removing an item meant shifting the values after it. | [View](https://github.com/Leyaneida/Leyaneida.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | I worked with nodes and pointers to insert, delete, and copy elements in a singly linked list. | [View](https://github.com/Leyaneida/Leyaneida.github.io/tree/main/labs/lab05-linked-list) |
